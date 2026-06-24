@@ -1,28 +1,20 @@
-# Employee Salary Analysis
+# Employee Data Analysis
 
 ## Project Overview
-This Power BI project analyzes employee data to gain insights into salary distribution, age demographics, locations, and gift preferences.
+This project analyzes employee data using Microsoft Excel.
 
 ## Tools Used
-- Power BI
-- DAX
-- Data Modeling
-- Data Visualization
+- Microsoft Excel
+- Formulas
+- Charts
+- Data Cleaning
 
 ## Key Insights
-- Salary analysis by employee
-- Age-wise employee distribution
-- Location-wise employee analysis
-- Gift preference analysis
-
-## Dashboard Features
-- Interactive Charts
-- Donut Charts
-- Bar Charts
-- Line Charts
-- Filters and Slicers
+- Employee salary analysis
+- Age analysis
+- Employee information overview
+- Basic data visualization
 
 ## Files Included
-- Employee Salary Analysis.pbix
-- Dataset
-- Dashboard Screenshots
+- Employee Dataset.xlsx
+- Analysis Screenshots
